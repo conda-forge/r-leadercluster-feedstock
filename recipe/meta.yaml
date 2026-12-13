@@ -3,7 +3,7 @@
 
 package:
   name: r-leadercluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ae2254e88e8ff17b8498155a024c656e17456dab2438e0b5a21ed070b23a95aa
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
